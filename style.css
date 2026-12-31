@@ -1,10 +1,10 @@
 
-@font-face{font-family:P;src:url(assets/playfairdisplay.ttf)}
-@font-face{font-family:J;src:url(assets/shipporiminchob1.ttf)}
+@font-face{font-family:P;src:url(assets/playfairdisplay.woff) format("woff");font-display:swap}
+@font-face{font-family:J;src:url(assets/shipporiminchob1.woff) format("woff");font-display:swap}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{scroll-padding-top:84px}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.8 P,J,serif;-webkit-font-smoothing:antialiased;
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.8 P,J,"Hiragino Mincho ProN","Yu Mincho",serif;-webkit-font-smoothing:antialiased;
  --bg:#1c1a18;--fg:#f6f4e7;--ivory:#f3eee4;--ink:#2a2724;--g:#c9a96e;--gt:#c9a96e;--mute:#c1b9aa;--line:#c9a96e44;--card:#25211c;--ac:#315BE8}
 
 html[lang=ja] [lang=en],html[lang=en] [lang=ja]{display:none!important}
